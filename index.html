@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Math Solver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Smart Math Solver</h1>
+    <p>Engineering Mathematics Calculator</p>
+</header>
+
+<main>
+    <section class="card">
+        <h2>Select Operation</h2>
+
+        <select id="operation">
+            <option value="add">Matrix Addition</option>
+            <option value="sub">Matrix Subtraction</option>
+            <option value="mul">Matrix Multiplication</option>
+            <option value="det">Determinant of A</option>
+            <option value="inv">Inverse of A</option>
+            <option value="solve">Solve AX = B</option>
+        </select>
+
+        <select id="size">
+            <option value="2">2 × 2 Matrix</option>
+            <option value="3">3 × 3 Matrix</option>
+        </select>
+    </section>
+
+    <section class="card">
+        <h2>Enter Matrix A</h2>
+        <div id="matrixA" class="matrix"></div>
+    </section>
+
+    <section class="card">
+        <h2>Enter Matrix B</h2>
+        <div id="matrixB" class="matrix"></div>
+    </section>
+
+    <button onclick="calculate()">Calculate</button>
+    <button class="sample" onclick="loadSample()">Load Sample</button>
+
+    <section class="card">
+        <h2>Final Result</h2>
+        <div id="result">Your answer will appear here.</div>
+    </section>
+</main>
+
+<footer>
+    <p>Developed by First Year Engineering Students</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

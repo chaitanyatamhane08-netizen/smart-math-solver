@@ -1,0 +1,110 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef2f8;
+    color: #17233b;
+    text-align: center;
+}
+
+header {
+    background: linear-gradient(120deg, #182848, #315efb);
+    color: white;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+main {
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 15px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 18px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000012;
+}
+
+select {
+    padding: 12px;
+    margin: 8px;
+    border: 1px solid #ccd5e3;
+    border-radius: 7px;
+    max-width: 100%;
+}
+
+.matrix {
+    display: grid;
+    grid-template-columns: repeat(3, 65px);
+    justify-content: center;
+    gap: 8px;
+}
+
+.matrix input {
+    width: 65px;
+    padding: 12px 5px;
+    text-align: center;
+    border: 1px solid #b8c5da;
+    border-radius: 6px;
+}
+
+button {
+    padding: 13px 25px;
+    margin: 7px;
+    background: #315efb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #183fc2;
+}
+
+.sample {
+    background: #15965a;
+}
+
+#result {
+    padding: 15px;
+    overflow-x: auto;
+    font-weight: bold;
+}
+
+#result table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+#result td {
+    border: 1px solid #aab8d0;
+    padding: 12px 20px;
+}
+
+footer {
+    padding: 15px;
+    color: #64748b;
+}
+
+@media(max-width:500px) {
+    .matrix {
+        grid-template-columns: repeat(3, 55px);
+    }
+
+    .matrix input {
+        width: 55px;
+    }
+}
